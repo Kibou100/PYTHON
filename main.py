@@ -1,6 +1,6 @@
 import numpy as np
 
-print(np.arange(2,10))
+"""print(np.arange(2,10))
 print(np.zeros(2))
 
 print(np.arange(2,10))
@@ -22,6 +22,12 @@ print(original_list)
 
 
 print(np.array(original_list))
-print(np.array(copied_list))
+print(np.array(copied_list))"""
 
 
+a = np.arange(1, 5) . reshape(2, 2)
+b = np.arange(4, 8) . reshape(2, 2)
+print(a)
+print(b)
+print(a @ b)
+print(a * b)
