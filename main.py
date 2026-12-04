@@ -1,0 +1,27 @@
+import numpy as np
+
+print(np.arange(2,10))
+print(np.zeros(2))
+
+print(np.arange(2,10))
+print(np.linspace(2,10,5))
+print(np.arange(25).reshape(5,5))
+my_list=[1,2,3,4,5]
+print(my_list+[2])
+my_array=np.array(my_list)
+print(my_array+2)
+
+original_list=[1,2,3,4,5]
+copied_list=original_list.copy()
+print(copied_list)  
+print(original_list)
+
+copied_list=original_list
+print(copied_list)  
+print(original_list)
+
+
+print(np.array(original_list))
+print(np.array(copied_list))
+
+
