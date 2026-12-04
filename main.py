@@ -33,3 +33,5 @@ print(a @ b)
 print(a * b)
 c = np.array([49,62,58,69,43,101,52])
 print(c)
+
+#arman chakka 
